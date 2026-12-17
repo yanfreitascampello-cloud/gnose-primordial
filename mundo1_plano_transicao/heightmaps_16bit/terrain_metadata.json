@@ -1,0 +1,50 @@
+{
+  "world": "Mundo1_PlanoTransicao",
+  "dimensions_studs": [
+    20000,
+    20000
+  ],
+  "y_range_studs": [
+    -128.0,
+    1536.0
+  ],
+  "voxel_size_studs": 4,
+  "master_grid_px": [
+    5001,
+    5001
+  ],
+  "tile_grid_px": [
+    2501,
+    2501
+  ],
+  "tile_size_studs": [
+    10000,
+    10000
+  ],
+  "elevation_stats": {
+    "min_studs": 2.0,
+    "max_studs": 1520.0,
+    "mean_studs": 348.48
+  },
+  "seam_verification_uint16_max_error": {
+    "NW_to_NE": 0,
+    "SW_to_SE": 0,
+    "NW_to_SW": 0,
+    "NE_to_SE": 0,
+    "quad_origin_0_0_values": [
+      9643,
+      9643,
+      9643,
+      9643
+    ],
+    "passed": true
+  },
+  "biome_coverage_pct": {
+    "FlorestaDensa": 13.01,
+    "CamposSavanas": 27.36,
+    "RegioesMontanhosas": 28.24,
+    "ValesFluviais": 18.19,
+    "TerrasAntigas": 13.2
+  },
+  "water_coverage_pct": 2.78
+}

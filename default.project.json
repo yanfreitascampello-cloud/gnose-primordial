@@ -1,0 +1,29 @@
+{
+  "name": "GnosePrimordial_Mundo1_PlanoTransicao",
+  "tree": {
+    "$className": "DataModel",
+    "Workspace": {
+      "$className": "Workspace",
+      "$properties": {
+        "StreamingEnabled": true,
+        "FallenPartsDestroyHeight": -400
+      }
+    },
+    "Lighting": {
+      "$className": "Lighting",
+      "$properties": {
+        "ClockTime": 14.2,
+        "Brightness": 1.95,
+        "GlobalShadows": true,
+        "GeographicLatitude": 48,
+        "ExposureCompensation": -0.08
+      }
+    },
+    "ServerStorage": {
+      "$className": "ServerStorage",
+      "GnosePrimordial_Builder": {
+        "$path": "mundo1_plano_transicao/src"
+      }
+    }
+  }
+}
